@@ -30,7 +30,7 @@ export default function Layout() {
             title: 'Notes',
             headerRight: () => (
               <button onClick={toggleTheme} style={{ marginRight: 10 }}>
-                {theme === 'light' ? '🌙' : '☀️'}
+                {theme === 'light' ? 'moode sombre' : 'mode clair'}
               </button>
             ),
           }}
